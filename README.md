@@ -14,6 +14,9 @@
   ![Oracle APEX](https://img.shields.io/badge/Oracle%20APEX-1e3a8a?style=for-the-badge&logo=oracle&color=cfe2f3) 
 
   ### Projetos em Destaque
+  **Doces da Vó Nena** | Site responsivo de uma confeitaria fictícia, com simulador de encomendas em JavaScript puro: total em tempo real, regras de negócio, validação de formulário e localStorage.
+  <br>🔗 https://yas-kbohnen.github.io/doces-da-vo-nena/ · [código](https://github.com/yas-kbohnen/doces-da-vo-nena)
+
   **Meu Perfil** | Página de apresentação pessoal desenvolvida com HTML, CSS e JavaScript.
   <br>🔗 https://yas-kbohnen.github.io/meu-perfil/
 
