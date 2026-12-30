@@ -1,9 +1,9 @@
-  ### Olá, meu nome é Yasmin!
+  ### Olá, eu sou a Yasmin!
+  Desenvolvedora de Software | Oracle APEX, PL/SQL e Front-end
 
-  - Estudante de Análise e Desenvolvimento de Sistemas 
-  - Desenvolvedora Front-End com experiência em Oracle APEX  
-  - Apaixonada por resolver problemas através da lógica
-  - Criando soluções intuitivas que simplificam processos  
+  - Trabalho com sistemas corporativos desde 2023, hoje no desenvolvimento de um ERP, com apoio de IA
+  - Aqui ficam meus projetos de front-end, com HTML, CSS e JavaScript
+  - Curso Análise e Desenvolvimento de Sistemas na Unisinos
 
   ### Tecnologias & Ferramentas
   ![HTML5](https://img.shields.io/badge/HTML5-1e3a8a?style=for-the-badge&color=cfe2f3)
